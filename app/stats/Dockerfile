@@ -1,9 +1,10 @@
-From node:24-alpine
+FROM node:24-alpine
 
-WORKDIR ./app
+WORKDIR /app
 
-COPY package.json  Server.js
+COPY package.json .
+COPY server.js .
 
 EXPOSE 3000
 
-CMD ["node", "Server.js"]
+CMD ["node", "server.js"]
